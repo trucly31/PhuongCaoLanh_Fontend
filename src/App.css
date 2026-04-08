@@ -1,0 +1,52 @@
+:root {
+  --app-bg: #f5f7fb;
+  --card-shadow: 0 10px 25px rgba(16, 24, 40, 0.08);
+}
+
+body {
+  margin: 0;
+  background: var(--app-bg);
+}
+
+a {
+  text-decoration: none;
+}
+
+
+
+.app-section {
+  padding: 2rem 0;
+}
+
+.card {
+  border: 0;
+  box-shadow: var(--card-shadow);
+}
+
+.card .card-img-top {
+  object-fit: cover;
+}
+
+.badge-soft {
+  background: rgba(13, 110, 253, 0.1);
+  color: #0d6efd;
+}
+
+.text-muted-2 {
+  color: rgba(33, 37, 41, 0.65) !important;
+}
+
+.hero {
+  background: radial-gradient(1000px 500px at 15% 10%, rgba(255, 255, 255, 0.25), transparent),
+    linear-gradient(135deg, #0d6efd 0%, #0b5ed7 40%, #084298 100%);
+  color: white;
+}
+
+.hero .hero-card {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.navbar {
+  backdrop-filter: blur(10px);
+}

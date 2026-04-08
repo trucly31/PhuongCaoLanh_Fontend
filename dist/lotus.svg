@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Lá sen xanh dưới -->
+  <ellipse cx="50" cy="78" rx="28" ry="10" fill="#2e7d4f" opacity="0.85"/>
+  <ellipse cx="30" cy="80" rx="18" ry="7" fill="#388e3c" opacity="0.7" transform="rotate(-20,30,80)"/>
+  <ellipse cx="70" cy="80" rx="18" ry="7" fill="#388e3c" opacity="0.7" transform="rotate(20,70,80)"/>
+
+  <!-- Cánh sau (tầng 3 - nhạt hơn) -->
+  <ellipse cx="50" cy="52" rx="10" ry="22" fill="#f48fb1" opacity="0.5" transform="rotate(-35,50,52)"/>
+  <ellipse cx="50" cy="52" rx="10" ry="22" fill="#f48fb1" opacity="0.5" transform="rotate(35,50,52)"/>
+
+  <!-- Cánh giữa (tầng 2) -->
+  <ellipse cx="50" cy="50" rx="10" ry="24" fill="#f06292" opacity="0.75" transform="rotate(-18,50,50)"/>
+  <ellipse cx="50" cy="50" rx="10" ry="24" fill="#f06292" opacity="0.75" transform="rotate(18,50,50)"/>
+  <ellipse cx="50" cy="50" rx="10" ry="24" fill="#e91e8c" opacity="0.6" transform="rotate(-50,50,50)"/>
+  <ellipse cx="50" cy="50" rx="10" ry="24" fill="#e91e8c" opacity="0.6" transform="rotate(50,50,50)"/>
+
+  <!-- Cánh trước (tầng 1 - đậm nhất) -->
+  <ellipse cx="50" cy="55" rx="9" ry="22" fill="#e91e8c" opacity="0.9"/>
+  <ellipse cx="50" cy="53" rx="9" ry="22" fill="#e91e8c" opacity="0.85" transform="rotate(-28,50,53)"/>
+  <ellipse cx="50" cy="53" rx="9" ry="22" fill="#e91e8c" opacity="0.85" transform="rotate(28,50,53)"/>
+
+  <!-- Nhụy vàng trung tâm -->
+  <circle cx="50" cy="52" r="10" fill="#fff9c4"/>
+  <circle cx="50" cy="52" r="7" fill="#fdd835"/>
+  <circle cx="50" cy="52" r="4" fill="#f9a825"/>
+
+  <!-- Các chấm nhụy -->
+  <circle cx="50" cy="46" r="1.5" fill="#e65100"/>
+  <circle cx="55" cy="48" r="1.5" fill="#e65100"/>
+  <circle cx="56" cy="54" r="1.5" fill="#e65100"/>
+  <circle cx="50" cy="57" r="1.5" fill="#e65100"/>
+  <circle cx="44" cy="54" r="1.5" fill="#e65100"/>
+  <circle cx="45" cy="48" r="1.5" fill="#e65100"/>
+</svg>

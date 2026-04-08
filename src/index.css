@@ -1,0 +1,106 @@
+:root {
+  --app-bg: #f4f7f5;
+  --card-shadow: 0 6px 20px rgba(0, 98, 65, 0.08);
+  --green-primary: #006241;
+  --green-mid: #009b5b;
+  --green-light: #e8f5ee;
+}
+
+body {
+  margin: 0;
+  background: var(--app-bg);
+}
+
+a {
+  text-decoration: none;
+}
+
+.app-section {
+  padding: 2rem 0;
+}
+
+.card {
+  border: 0;
+  box-shadow: var(--card-shadow);
+}
+
+.card .card-img-top {
+  object-fit: cover;
+}
+
+.badge-soft {
+  background: rgba(0, 155, 91, 0.12);
+  color: var(--green-primary);
+}
+
+.text-muted-2 {
+  color: rgba(33, 37, 41, 0.65) !important;
+}
+
+/* ── HERO ─────────────────────────────────────────────────── */
+.hero {
+  background:
+    radial-gradient(900px 400px at 10% 20%, rgba(255, 255, 255, 0.18), transparent),
+    linear-gradient(135deg, #004d33 0%, #006241 40%, #009b5b 100%);
+  color: white;
+}
+
+.hero .hero-card {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.96);
+}
+
+/* ── NAVBAR ───────────────────────────────────────────────── */
+.navbar {
+  backdrop-filter: blur(10px);
+}
+
+.navbar-nav .nav-link.active {
+  color: var(--green-primary) !important;
+}
+
+/* ── BUTTONS ──────────────────────────────────────────────── */
+.btn-success {
+  background-color: var(--green-primary);
+  border-color: var(--green-primary);
+}
+
+.btn-success:hover {
+  background-color: #005235;
+  border-color: #005235;
+}
+
+.btn-outline-success {
+  color: var(--green-primary);
+  border-color: var(--green-primary);
+}
+
+.btn-outline-success:hover {
+  background-color: var(--green-primary);
+  border-color: var(--green-primary);
+}
+
+/* ── ADMIN SIDEBAR ────────────────────────────────────────── */
+.list-group-item.active {
+  background-color: var(--green-light);
+  color: var(--green-primary) !important;
+  border-color: var(--green-light);
+}
+
+/* ── RICH TEXT EDITOR ─────────────────────────────────────── */
+.ql-container {
+  min-height: 260px;
+}
+
+/* ── LOADING SKELETON ─────────────────────────────────────── */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #e8f0eb 25%, #d4e8da 50%, #e8f0eb 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 4px;
+}
